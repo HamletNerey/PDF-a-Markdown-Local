@@ -1,0 +1,7 @@
+mcp
+langchain
+langchain-ollama
+ollama
+pyinstaller
+modelcontextprotocol
+pypdf
